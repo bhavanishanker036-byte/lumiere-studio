@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #faf7f1;
+    color: #40372e;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 8%;
+    background: #faf7f1;
+}
+
+.logo {
+    font-size: 25px;
+    letter-spacing: 3px;
+    color: #40372e;
+}
+
+.logo span {
+    color: #b3945d;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #62574b;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.nav-button,
+.main-button {
+    background: #aa8956;
+    color: white;
+    padding: 13px 23px;
+    text-decoration: none;
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.hero {
+    min-height: 520px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background: #eee5d8;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.tagline,
+.eyebrow {
+    color: #a48656;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.15;
+    font-weight: normal;
+    margin-bottom: 22px;
+}
+
+.hero-text {
+    font-family: Arial, sans-serif;
+    color: #75695c;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.about,
+.services,
+.contact {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.about h2,
+.services h2,
+.contact h2 {
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.about p:not(.eyebrow),
+.contact p:not(.eyebrow) {
+    color: #75695c;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+
+.service-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-card {
+    flex: 1;
+    padding: 45px 20px;
+    background: #f0e9de;
+    border: 1px solid #e4d8c6;
+}
+
+.service-card h3 {
+    color: #8e7149;
+    margin-bottom: 15px;
+    font-size: 23px;
+    font-weight: normal;
+}
+
+.service-card p {
+    color: #75695c;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.contact {
+    background: #eee5d8;
+}
+
+.contact .main-button {
+    margin-top: 25px;
+}
+
+footer {
+    background: #40372e;
+    color: #faf7f1;
+    text-align: center;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .service-container {
+        flex-direction: column;
+    }
+}
